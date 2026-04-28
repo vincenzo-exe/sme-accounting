@@ -1,0 +1,17 @@
+# Environment variables
+.env
+*.env
+sme-accounting/.env
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Database
+*.db
+accounting.db
+
+# IDE
+.vscode/
+.idea/
